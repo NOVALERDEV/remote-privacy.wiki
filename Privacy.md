@@ -32,4 +32,4 @@ This Privacy Policy is effective as of [[Date]] and will remain in effect except
 
 ## Contact Information
 
-For any questions or concerns regarding the privacy policy, please send [["me"]] an email to [[hocin_2000fr@hotmail.com]].
+For any questions or concerns regarding the privacy policy, please send [["me"]] an email to hocin_2000fr@hotmail.com.
